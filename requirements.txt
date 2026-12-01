@@ -1,6 +1,6 @@
 asana==5.5.1
     # via -r requirements.in
-certifi==2026.10.23
+certifi==2026.11.20
     # via
     #   asana
     #   requests
@@ -8,7 +8,7 @@ cffi==2.1.1
     # via
     #   cryptography
     #   pynacl
-charset-normalizer==3.5.2
+charset-normalizer==3.5.3
     # via requests
 cryptography==50.0.2
     # via pyjwt
