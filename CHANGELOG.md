@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.0.8](https://github.com/RockefellerArchiveCenter/dependency_tasks/compare/v1.0.7...v1.0.8) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** Scheduled dependency updates ([530bc2e](https://github.com/RockefellerArchiveCenter/dependency_tasks/commit/530bc2ed55943b2b24f0466519b6f5e26ca561bd))
+* **deps:** Scheduled dependency updates ([a51fae8](https://github.com/RockefellerArchiveCenter/dependency_tasks/commit/a51fae8e335f8303aabb6ed494b423921a83ea46))
+
 ## [1.0.7](https://github.com/RockefellerArchiveCenter/dependency_tasks/compare/v1.0.6...v1.0.7) (2026-11-02)
 
 
